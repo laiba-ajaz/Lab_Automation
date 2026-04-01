@@ -1,0 +1,35 @@
+<?php
+// include '../config/Database.php';
+
+// $start = $_GET['start'];
+// $end   = $_GET['end'];
+
+// $db = new Database();
+// $conn = $db->conn;
+
+// header("Content-Type: application/vnd.ms-excel");
+// header("Content-Disposition: attachment; filename=report.xls");
+
+// echo "<table border='1'>
+// <tr>
+// <th>ID</th>
+// <th>Product</th>
+// <th>Status</th>
+// </tr>";
+
+// $sql = "SELECT id, product_name, status 
+//         FROM product_test 
+//         WHERE testing_date BETWEEN '$start' AND '$end'";
+
+// $result = $conn->query($sql);
+
+// while($row = $result->fetch_assoc()){
+//     echo "<tr>
+//         <td>{$row['id']}</td>
+//         <td>{$row['product_name']}</td>
+//         <td>{$row['status']}</td>
+//     </tr>";
+// }
+
+// echo "</table>";
+?>
